@@ -2,7 +2,7 @@
 
 B.Tech in Power Electronics & Instrumentation Engineering · Assam, India
 
-Currently learning PCB design, embedded systems, microcontrollers, MATLAB, and machine learning while working through NPTEL coursework. Interested in electric vehicles, renewable energy, machine learning, and VLSI.
+Currently learning PCB design, embedded systems, microcontrollers, MATLAB, and machine learning while working through NPTEL coursework. Interested in electric vehicles, renewable energy, machine learning, and VLSI. And also I vouch for everything open source ; looking forward to contribute to the open-source ecosystem through my skills. 
 
 *Specialization is for insects.* I also write free-form poetry, play guitar, travel, and edit films.
 
