@@ -15,9 +15,5 @@ jobs:
       - uses: knowprasad/YourTomo@main
         with:
           username: Bharnij
-          style: both
-          theme: mochi
-          hero-name: "Bharnij M Kashyap"
-          hero-role: "Power Electronics & Instrumentation"
-          hero-fields: "PCB design · embedded systems · ML · VLSI"
+          style: pixel
           timezone-offset-minutes: "330"
