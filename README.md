@@ -1,10 +1,20 @@
-# Bharnij M Kashyap
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/neko-hero.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/neko-hero-light.svg">
+  <img alt="Bharnij M Kashyap — Mochi-Neko hero" src="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/neko-hero.svg" width="100%">
+</picture>
 
 B.Tech in Power Electronics & Instrumentation Engineering · Assam, India
 
-Currently learning PCB design, embedded systems, microcontrollers, MATLAB, and machine learning while working through NPTEL coursework. Interested in electric vehicles, renewable energy, machine learning, and VLSI. And also I vouch for everything open source ; looking forward to contribute to the open-source ecosystem through my skills. 
+Currently learning PCB design, embedded systems, microcontrollers, MATLAB, and machine learning while working through NPTEL coursework. Interested in electric vehicles, renewable energy, machine learning, and VLSI. And also I vouch for everything open source ; looking forward to contribute to the open-source ecosystem through my skills.
 
 *Specialization is for insects.* I also write free-form poetry, play guitar, travel, and edit films.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/pet.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/pet-light.svg">
+  <img alt="my github pet" src="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/pet.svg" width="100%">
+</picture>
 
 ---
 
