@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/neko-hero.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/neko-hero-light.svg">
-  <img alt="Bharnij M Kashyap — Mochi-Neko hero" src="https://raw.githubusercontent.com/Bharnij/Bharnij/main/dist/neko-hero.svg" width="100%">
-</picture>
+# Bharnij M Kashyap
 
 B.Tech in Power Electronics & Instrumentation Engineering · Assam, India
 
