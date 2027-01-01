@@ -6,7 +6,7 @@ Currently learning PCB design, embedded systems, microcontrollers, MATLAB, and m
 
 *Specialization is for insects.* I also write free-form poetry, play guitar, travel, and edit films.
 
-![GitHub Insight Terminal](https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=Bharnij&theme=boot)
+![GitHub Insight Terminal](https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=Bharnij&theme=ubuntu)
 
 ---
 
